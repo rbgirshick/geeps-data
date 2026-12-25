@@ -15,13 +15,13 @@
  "CRG2": {
   "file": "crags.bin.gz",
   "made": "2026-12-25",
-  "size": 12561365,
-  "sha256": "855bf0e97b4cf8c9588c3dac0f68fd24bbadf09fff7638ab60f25cba9f0f8b04",
+  "size": 12559818,
+  "sha256": "f7c2108caa37d2fc0dff464d21b3c2dbe2aef4e60d31cb6a595ff969cdee0566",
   "count": {
-   "openbeta": 32682,
-   "openstreetmap": 26668,
+   "openbeta": 32680,
+   "openstreetmap": 26662,
    "climbs": 228165
   },
-  "download": 4728940
+  "download": 4728096
  }
 }
