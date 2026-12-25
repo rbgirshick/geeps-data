@@ -4,7 +4,7 @@ Climbing crags and place names for Geeps, a map app that works without a signal.
 
 | File | What | Made from | Terms |
 |---|---|---|---|
-| `crags.bin.gz` | Names, positions, route counts, kinds and grades of climbing crags | [OpenBeta](https://openbeta.io) (CC0) and © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| `crags.bin.gz` | Climbing crags, and the names, grades, kinds and first ascents of their climbs | [OpenBeta](https://openbeta.io) (CC0) and © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `names.dat.gz` | Named places in the US, and cities of the world | [USGS Geographic Names Information System](https://www.usgs.gov/us-board-on-geographic-names), [Natural Earth](https://www.naturalearthdata.com) | Public domain |
 | `index.json` | Date, size and checksum of each | | |
 
@@ -14,6 +14,6 @@ Climbing is dangerous, and this data can be wrong or out of date. Check access a
 
 Both are little-endian and packed with gzip.
 
-`crags.bin`: `CRG1`; the number of crags (int32); latitudes, then longitudes (int32, 1e-7 degrees); offsets into the text (int32, one more than there are crags); the smallest map zoom to show each at (byte); then the text in UTF-8, tab-separated: name, area, routes, kinds, grades, source (`b` OpenBeta, `o` OpenStreetMap). Kinds are `s` sport, `t` trad, `b` bouldering, `r` top rope, `i` ice and mixed, `a` alpine, `d` aid, `m` multi-pitch.
+`crags.bin`: `CRG2`; the numbers of crags and climbs, and the size of the crags' text (int32). For each crag its latitude, longitude (int32, 1e-7 degrees), offset into the crags' text, first climb, offset into the climbs' text (int32, the last three with one extra at the end), and the smallest map zoom to show it at (byte). For each climb its kinds (byte, from the lowest bit: sport, trad, bouldering, top rope, ice and mixed, alpine, aid) and grade (byte: 5.0 to 5.15d are 0 to 63, VB to V17 are 100 to 118, WI1 to WI8 are 201 to 208, 255 is unknown). Then the crags' text in UTF-8, tab-separated: name, area, routes, kinds, grades, source (`b` OpenBeta, `o` OpenStreetMap). Last the climbs' text, a line for each: name, grade, first ascent, protection. A line starting with a tab comes before the climbs of each wall: its name, if there is more than one, and `1` if they are in order from left to right.
 
 `names.dat`: `NAM1`; the numbers of names, places and areas, and the sizes in bytes of the names and of the areas (uint32); the areas, then the names in order, each ending in a newline (a name with accents is followed by a tab and the same without them); how many places have each name (varint); and for the places in the same order their kinds (byte), areas (uint16), latitudes and longitudes (24 bits, over 180 and 360 degrees).

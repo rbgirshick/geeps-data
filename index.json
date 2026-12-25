@@ -1,16 +1,4 @@
 {
- "CRG1": {
-  "file": "crags.bin.gz",
-  "made": "2026-12-25",
-  "size": 3469850,
-  "sha256": "c0b22ab056db23ffd6e0f2389c9d08224c70c0dc55a7029157b893e01f9aaf41",
-  "count": {
-   "openbeta": 32682,
-   "openstreetmap": 26668,
-   "routes": 275471
-  },
-  "download": 1237951
- },
  "NAM1": {
   "file": "names.dat.gz",
   "made": "2026-12-25",
@@ -23,5 +11,17 @@
    "cities": 4215
   },
   "download": 8161050
+ },
+ "CRG2": {
+  "file": "crags.bin.gz",
+  "made": "2026-12-25",
+  "size": 12561365,
+  "sha256": "855bf0e97b4cf8c9588c3dac0f68fd24bbadf09fff7638ab60f25cba9f0f8b04",
+  "count": {
+   "openbeta": 32682,
+   "openstreetmap": 26668,
+   "climbs": 228165
+  },
+  "download": 4728940
  }
 }
