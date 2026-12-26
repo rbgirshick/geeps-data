@@ -43,13 +43,13 @@
  "WCS1": {
   "file": "toilets.bin.gz",
   "made": "2026-12-26",
-  "size": 13143894,
-  "sha256": "dbe29f7d9dee8a2eae6446c653017eb6b1e7863b9143f8b875e1cf750597e405",
+  "size": 13142464,
+  "sha256": "da204956cb0d2ef4f7f1889b37ef5faa0b90c68a54d3f2fd12cb913aa758ea6d",
   "count": {
-   "toilets": 551936,
-   "own": 454502,
-   "in_a_place": 97434
+   "toilets": 551931,
+   "own": 454501,
+   "in_a_place": 97430
   },
-  "download": 6114924
+  "download": 6114651
  }
 }
