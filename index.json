@@ -15,28 +15,28 @@
  "CRG2": {
   "file": "crags.bin.gz",
   "made": "2026-12-26",
-  "size": 12560473,
-  "sha256": "4c5f3349234feba96cfc2dc5a04eec0ecd28e2c33df832f46d04f85b9a4c009a",
+  "size": 12562764,
+  "sha256": "ca5fde24f3e97cbe40aae2e914726c454a0042e33a00fde08039e4accb2a0a40",
   "count": {
-   "openbeta": 32680,
-   "openstreetmap": 26676,
-   "climbs": 228165
+   "openbeta": 32672,
+   "openstreetmap": 26673,
+   "climbs": 228204
   },
-  "download": 4728445
+  "download": 4727989
  },
  "SPT1": {
   "file": "spots.bin.gz",
   "made": "2026-12-26",
-  "size": 3359719,
-  "sha256": "ffc02a700cf688bb3186a46e5834a225eee67f064844059eba99425cffdd7eeb",
+  "size": 3359961,
+  "sha256": "e8a76e8615f84f0dfe76f3e18ab69b8598d6dbbf432d4176cf45b70b33c3b728",
   "count": {
-   "trailheads": 21216,
-   "waterfalls": 86942,
+   "trailheads": 21218,
+   "waterfalls": 86945,
    "rangers": 4988,
    "visitor_centers": 4905,
-   "hot_springs": 5631,
-   "spots": 123682
+   "hot_springs": 5633,
+   "spots": 123689
   },
-  "download": 1642227
+  "download": 1642322
  }
 }
