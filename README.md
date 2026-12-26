@@ -1,10 +1,11 @@
 # Geeps data
 
-Climbing crags and place names for Geeps, a map app that works without a signal. A job renews these files about once a month; nothing here is edited by hand.
+Climbing crags, trailheads, waterfalls and the like, and place names for Geeps, a map app that works without a signal. A job renews these files about once a month; nothing here is edited by hand.
 
 | File | What | Made from | Terms |
 |---|---|---|---|
 | `crags.bin.gz` | Climbing crags, and the names, grades, kinds and first ascents of their climbs | [OpenBeta](https://openbeta.io) (CC0) and © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| `spots.bin.gz` | Trailheads, waterfalls, ranger stations, visitor centers and hot springs | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, and more US waterfalls from the [USGS](https://www.usgs.gov/us-board-on-geographic-names) | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `names.dat.gz` | Named places in the US, and cities of the world | [USGS Geographic Names Information System](https://www.usgs.gov/us-board-on-geographic-names), [Natural Earth](https://www.naturalearthdata.com) | Public domain |
 | `index.json` | Date, size and checksum of each | | |
 
@@ -12,8 +13,10 @@ Climbing is dangerous, and this data can be wrong or out of date. Check access a
 
 ## Formats
 
-Both are little-endian and packed with gzip.
+All are little-endian and packed with gzip.
 
 `crags.bin`: `CRG2`; the numbers of crags and climbs, and the size of the crags' text (int32). For each crag its latitude, longitude (int32, 1e-7 degrees), offset into the crags' text, first climb, offset into the climbs' text (int32, the last three with one extra at the end), and the smallest map zoom to show it at (byte). For each climb its kinds (byte, from the lowest bit: sport, trad, bouldering, top rope, ice and mixed, alpine, aid) and grade (byte: 5.0 to 5.15d are 0 to 63, VB to V17 are 100 to 118, WI1 to WI8 are 201 to 208, 255 is unknown). Then the crags' text in UTF-8, tab-separated: name, area, routes, kinds, grades, source (`b` OpenBeta, `o` OpenStreetMap). Last the climbs' text, a line for each: name, grade, first ascent, protection. A line starting with a tab comes before the climbs of each wall: its name, if there is more than one, and `1` if they are in order from left to right.
+
+`spots.bin`: `SPT1`; the number of spots and the size of the text (int32). For each spot its latitude, longitude (int32, 1e-7 degrees), offset into the text (int32, with one extra at the end), and kind (byte: 0 trailhead, 1 waterfall, 2 ranger station, 3 visitor center, 4 hot spring). Then the text in UTF-8, tab-separated: name, which can be empty, and in the US the county and state.
 
 `names.dat`: `NAM1`; the numbers of names, places and areas, and the sizes in bytes of the names and of the areas (uint32); the areas, then the names in order, each ending in a newline (a name with accents is followed by a tab and the same without them); how many places have each name (varint); and for the places in the same order their kinds (byte), areas (uint16), latitudes and longitudes (24 bits, over 180 and 360 degrees).
