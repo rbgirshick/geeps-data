@@ -14,42 +14,57 @@
  },
  "CRG3": {
   "file": "crags.bin.gz",
-  "made": "2026-12-26",
-  "size": 13713684,
-  "sha256": "94021cf71bcc9d467dc022eb04ce590d28c62ba3428aad148a878dcc174f6924",
+  "made": "2026-12-27",
+  "size": 13713808,
+  "sha256": "d24f9d1188d934df9b4bbf6b9b9985fa691a2501f0e396b50be8938f0db46ec8",
   "count": {
    "openbeta": 32672,
-   "openstreetmap": 26689,
+   "openstreetmap": 26692,
    "climbs": 228204,
    "on_mountain_project": 203396
   },
-  "download": 5410336
+  "download": 5410497
  },
  "SPT1": {
   "file": "spots.bin.gz",
-  "made": "2026-12-26",
-  "size": 3360064,
-  "sha256": "1d965e3a030529667450586f43d2401f9cc3aaac24350522c18fe51a5eae10b1",
+  "made": "2026-12-27",
+  "size": 3360188,
+  "sha256": "1dd5ff414589d81f3c01f1ee238ab614bc2bfa79539bc1326fef2803a81393fa",
   "count": {
    "trailheads": 21218,
-   "waterfalls": 86950,
-   "rangers": 4987,
-   "visitor_centers": 4906,
-   "hot_springs": 5633,
-   "spots": 123694
+   "waterfalls": 86952,
+   "rangers": 4989,
+   "visitor_centers": 4907,
+   "hot_springs": 5632,
+   "spots": 123698
   },
-  "download": 1642371
+  "download": 1642426
  },
  "WCS1": {
   "file": "toilets.bin.gz",
-  "made": "2026-12-26",
-  "size": 13142464,
-  "sha256": "da204956cb0d2ef4f7f1889b37ef5faa0b90c68a54d3f2fd12cb913aa758ea6d",
+  "made": "2026-12-27",
+  "size": 13143263,
+  "sha256": "ba176998a6d0e54a065bb621ca4c207c4c23c7256b9996a45c851f92a93b5dfe",
   "count": {
-   "toilets": 551931,
-   "own": 454501,
-   "in_a_place": 97430
+   "toilets": 551949,
+   "own": 454506,
+   "in_a_place": 97443
   },
-  "download": 6114651
+  "download": 6114992
+ },
+ "LND1": {
+  "file": "land.bin.gz",
+  "made": "2026-12-27",
+  "size": 7438426,
+  "sha256": "7aaed4471db0f98b26a77c4407c48166f6d86e217ab37e18eb393678f0f45912",
+  "count": {
+   "springs": 301717,
+   "arches": 1787,
+   "glaciers": 9459,
+   "basins": 4265,
+   "swamps": 7554,
+   "land": 324782
+  },
+  "download": 3615568
  }
 }
