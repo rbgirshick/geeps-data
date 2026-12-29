@@ -69,28 +69,29 @@
  "CMP1": {
   "file": "camps.bin.gz",
   "made": "2026-12-29",
-  "size": 7038953,
-  "sha256": "bfef70ad2fb60b1959b46ab342e67a373d21e5d1bf524b65800c5bfb6cc2f52b",
+  "size": 10325995,
+  "sha256": "84b514ca23ffc6e5287916f80e9e91ae5c3dff92035d8f18d8ec3384f2f8cb19",
   "count": {
    "campgrounds": 102811,
    "rv_parks": 34991,
    "backcountry": 23331,
-   "campsites": 23887,
-   "tent_sites": 5949,
-   "camps": 190969
+   "other_camps": 23887,
+   "tent_sites": 5930,
+   "campsites": 122096,
+   "camps": 313046
   },
-  "download": 2990989
+  "download": 4427233
  },
  "WCS1": {
   "file": "toilets.bin.gz",
   "made": "2026-12-29",
-  "size": 13169047,
-  "sha256": "cfd59723981c84237099d99cf8763b3e8ad0fedc03ca0359f4a4cb206c2edda8",
+  "size": 13167681,
+  "sha256": "e54df8c3c152781dcd1366c25bf26f959a4dcf045af80e574fef294079c2000a",
   "count": {
-   "toilets": 551920,
+   "toilets": 551908,
    "own": 454501,
-   "in_a_place": 97419
+   "in_a_place": 97407
   },
-  "download": 6116669
+  "download": 6116275
  }
 }
