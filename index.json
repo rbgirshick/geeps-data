@@ -66,5 +66,16 @@
    "land": 324782
   },
   "download": 3615568
+ },
+ "PWR1": {
+  "file": "power.bin.gz",
+  "made": "2026-12-29",
+  "size": 5174595,
+  "sha256": "36bd93f7fe058b231f2cb8930a15e65fbfebe0249e5f432c6f89115765ea755d",
+  "count": {
+   "power_lines": 360676,
+   "points": 1707266
+  },
+  "download": 4256972
  }
 }
