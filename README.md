@@ -1,12 +1,13 @@
 # Geeps data
 
-Climbing crags, trailheads, waterfalls, springs and the like, power lines, and place names for Geeps, a map app that works without a signal. A job renews these files about once a month; nothing here is edited by hand.
+Climbing crags, trailheads, campsites, waterfalls, springs and the like, power lines, and place names for Geeps, a map app that works without a signal. A job renews these files about once a month; nothing here is edited by hand.
 
 | File | What | Made from | Terms |
 |---|---|---|---|
 | `crags.bin.gz` | Climbing crags, and the names, grades, kinds and first ascents of their climbs | [OpenBeta](https://openbeta.io) (CC0) and © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `spots.bin.gz` | Trailheads, waterfalls, ranger stations, visitor centers and hot springs | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, and more US waterfalls from the [USGS](https://www.usgs.gov/us-board-on-geographic-names) | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `toilets.bin.gz` | Public toilets | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
+| `camps.bin.gz` | Campgrounds, RV parks, backcountry camps, and places for single tents outside of campgrounds | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `land.bin.gz` | Springs, arches, and the names of glaciers, basins and swamps | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, and more in the US from the [USGS](https://www.usgs.gov/us-board-on-geographic-names) | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `power.bin.gz` | Power lines of North America on towers or tall poles, renewed every three months | © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors | [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/) |
 | `names.dat.gz` | Named places in the US, and cities of the world | [USGS Geographic Names Information System](https://www.usgs.gov/us-board-on-geographic-names), [Natural Earth](https://www.naturalearthdata.com) | Public domain |
@@ -22,7 +23,9 @@ All are little-endian and packed with gzip.
 
 `spots.bin`: `SPT1`; the number of spots and the size of the text (int32). For each spot its latitude, longitude (int32, 1e-7 degrees), offset into the text (int32, with one extra at the end), and kind (byte: 0 trailhead, 1 waterfall, 2 ranger station, 3 visitor center, 4 hot spring). Then the text in UTF-8, tab-separated: name, which can be empty, and in the US the county and state.
 
-`toilets.bin`: `WCS1`, and then the same as `spots.bin`. The kind is 5 if the toilets stand for themselves, and 6 if they are in a place such as a gas station. The text is the name of the toilets or of the place, which can be empty, and what else is known, such as `campsite, pit toilet, open 08:00-20:00`.
+`toilets.bin`: `WCS1`, and then the same as `spots.bin`. The kind is 5 if the toilets stand for themselves, and 6 if they are in a place such as a gas station. The text is the name of the toilets or of the place, which can be empty, and what else is known, such as `campground, pit toilet, open 08:00-20:00`.
+
+`camps.bin`: `CMP1`, and then the same as `spots.bin`. The kind is 12 for a campground, 13 for an RV park, 14 for a backcountry camp, 15 for a campsite without a road nearby that isn't marked as backcountry, and 16 for the place for a single tent. The text is the name, which can be empty, and what else is known, such as `up to 3 tents, pit toilet, no drinking water, free`. Where the middle of a camp is in a lake, its position is moved to the land.
 
 `land.bin`: `LND1`, and then the same as `spots.bin`, with the kinds 7 spring, 8 arch, 9 glacier, 10 basin and 11 swamp. Those without a name are springs and arches.
 

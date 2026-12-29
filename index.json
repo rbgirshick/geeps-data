@@ -40,18 +40,6 @@
   },
   "download": 1642426
  },
- "WCS1": {
-  "file": "toilets.bin.gz",
-  "made": "2026-12-27",
-  "size": 13143263,
-  "sha256": "ba176998a6d0e54a065bb621ca4c207c4c23c7256b9996a45c851f92a93b5dfe",
-  "count": {
-   "toilets": 551949,
-   "own": 454506,
-   "in_a_place": 97443
-  },
-  "download": 6114992
- },
  "LND1": {
   "file": "land.bin.gz",
   "made": "2026-12-27",
@@ -77,5 +65,32 @@
    "points": 1707266
   },
   "download": 4256972
+ },
+ "CMP1": {
+  "file": "camps.bin.gz",
+  "made": "2026-12-29",
+  "size": 7038953,
+  "sha256": "bfef70ad2fb60b1959b46ab342e67a373d21e5d1bf524b65800c5bfb6cc2f52b",
+  "count": {
+   "campgrounds": 102811,
+   "rv_parks": 34991,
+   "backcountry": 23331,
+   "campsites": 23887,
+   "tent_sites": 5949,
+   "camps": 190969
+  },
+  "download": 2990989
+ },
+ "WCS1": {
+  "file": "toilets.bin.gz",
+  "made": "2026-12-29",
+  "size": 13169047,
+  "sha256": "cfd59723981c84237099d99cf8763b3e8ad0fedc03ca0359f4a4cb206c2edda8",
+  "count": {
+   "toilets": 551920,
+   "own": 454501,
+   "in_a_place": 97419
+  },
+  "download": 6116669
  }
 }
